@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="1" ignored="0" total="7" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-20T02:54:14 IST" name="Suite" finished-at="2026-04-20T02:54:46 IST" duration-ms="32290">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidations.submitOrder()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" name="submitOrder" class="RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="SubmitorderTest.submitOrder(java.util.HashMap)[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" name="submitOrder" class="RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2026-04-20T02:54:14 IST" name="Submit Order Test" finished-at="2026-04-20T02:54:37 IST" duration-ms="23039">
+      <class name="RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:14 IST" name="launchApplication" finished-at="2026-04-20T02:54:17 IST" duration-ms="3107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:17 IST" name="submitOrder" data-provider="getData" finished-at="2026-04-20T02:54:26 IST" duration-ms="8383" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=india, password=Stella@4126, email=yuvrajsingh1407@gmail.com, products=[ZARA COAT 3, ADIDAS ORIGINAL]}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:26 IST" name="tearDown" finished-at="2026-04-20T02:54:26 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:26 IST" name="launchApplication" finished-at="2026-04-20T02:54:27 IST" duration-ms="1256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:27 IST" name="submitOrder" data-provider="getData" finished-at="2026-04-20T02:54:32 IST" duration-ms="4572" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=Australia, password=Monika@123, email=monika0509@gmail.com, products=[ADIDAS ORIGINAL]}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:32 IST" name="tearDown" finished-at="2026-04-20T02:54:32 IST" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:32 IST" name="launchApplication" finished-at="2026-04-20T02:54:34 IST" duration-ms="2310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryTest(java.util.HashMap)[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:34 IST" name="OrderHistoryTest" data-provider="getData" finished-at="2026-04-20T02:54:35 IST" depends-on-methods="submitOrder()" duration-ms="662" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=india, password=Stella@4126, email=yuvrajsingh1407@gmail.com, products=[ZARA COAT 3, ADIDAS ORIGINAL]}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:35 IST" name="tearDown" finished-at="2026-04-20T02:54:35 IST" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:35 IST" name="launchApplication" finished-at="2026-04-20T02:54:36 IST" duration-ms="1379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryTest(java.util.HashMap)[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:36 IST" name="OrderHistoryTest" data-provider="getData" finished-at="2026-04-20T02:54:37 IST" depends-on-methods="submitOrder()" duration-ms="530" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=Australia, password=Monika@123, email=monika0509@gmail.com, products=[ADIDAS ORIGINAL]}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest@6c284af]" started-at="2026-04-20T02:54:37 IST" name="tearDown" finished-at="2026-04-20T02:54:37 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RahulShettyUdemy.SeleniumframeworkDesign.SubmitorderTest -->
+    </test> <!-- Submit Order Test -->
+    <test started-at="2026-04-20T02:54:14 IST" name="Error validation Test" finished-at="2026-04-20T02:54:46 IST" duration-ms="32290">
+      <class name="RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" started-at="2026-04-20T02:54:14 IST" name="launchApplication" finished-at="2026-04-20T02:54:17 IST" duration-ms="3353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" started-at="2026-04-20T02:54:17 IST" name="submitOrder" finished-at="2026-04-20T02:54:18 IST" duration-ms="695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" started-at="2026-04-20T02:54:18 IST" name="tearDown" finished-at="2026-04-20T02:54:18 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" started-at="2026-04-20T02:54:18 IST" name="launchApplication" finished-at="2026-04-20T02:54:20 IST" duration-ms="1522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method retried="true" signature="submitOrderErrorValidation()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" started-at="2026-04-20T02:54:20 IST" name="submitOrderErrorValidation" finished-at="2026-04-20T02:54:37 IST" duration-ms="17409" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[lists don't have the same size expected [2] but found [0]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: lists don't have the same size expected [2] but found [0]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1431)
+at org.testng.Assert.assertEquals(Assert.java:1395)
+at org.testng.Assert.assertEquals(Assert.java:1642)
+at org.testng.Assert.assertEquals(Assert.java:1618)
+at RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations.submitOrderErrorValidation(ErrorValidations.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrderErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" started-at="2026-04-20T02:54:37 IST" name="tearDown" finished-at="2026-04-20T02:54:37 IST" duration-ms="200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" started-at="2026-04-20T02:54:37 IST" name="launchApplication" finished-at="2026-04-20T02:54:39 IST" duration-ms="1299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrderErrorValidation()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" started-at="2026-04-20T02:54:39 IST" name="submitOrderErrorValidation" finished-at="2026-04-20T02:54:46 IST" duration-ms="7459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrderErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations@7a6d7e92]" started-at="2026-04-20T02:54:46 IST" name="tearDown" finished-at="2026-04-20T02:54:46 IST" duration-ms="123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RahulShettyUdemy.SeleniumframeworkDesign.ErrorValidations -->
+    </test> <!-- Error validation Test -->
+  </suite> <!-- Suite -->
+</testng-results>

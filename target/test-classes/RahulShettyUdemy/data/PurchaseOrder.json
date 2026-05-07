@@ -1,0 +1,17 @@
+[
+	{
+		"email" : "yuvrajsingh1407@gmail.com",
+		"password" : "Stella@4126",
+		"products" : [
+			"ZARA COAT 3",
+			"ADIDAS ORIGINAL"
+		],
+		"country" : "india"
+	},
+	{
+				"email" : "monika0509@gmail.com",
+				"password" : "Monika@123",
+				"products" : ["ADIDAS ORIGINAL"],
+				"country" : "Australia"
+	}
+]
